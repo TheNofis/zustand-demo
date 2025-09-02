@@ -1,6 +1,5 @@
 <div align="center">
   <img src="./public/placeholder-logo.svg" alt="logo" width="120" />
-  [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?style=for-the-badge)](https://zustand-demo-git-master-thenofis-project.vercel.app/)
   <h1>Zustand Demo 🐻</h1>
   <p>
     Интерактивная "песочница" для демонстрации возможностей state manager'а Zustand в связке с Next.js, TypeScript и Tailwind CSS.
@@ -14,6 +13,8 @@
 **"Zustand Demo"** — это практическое руководство по работе с одним из самых элегантных решений для управления состоянием в экосистеме React.
 
 Проект создан для глубокого изучения **Zustand**, от базовых принципов до асинхронных операций. Особое внимание уделено чистоте кода, продуманной архитектуре и качественному UI, реализованному с помощью **shadcn/ui**.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?style=for-the-badge)](https://zustand-demo-git-master-thenofis-project.vercel.app/)
 
 ---
 
