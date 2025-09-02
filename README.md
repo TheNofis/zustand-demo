@@ -1,5 +1,6 @@
 <div align="center">
   <img src="./public/placeholder-logo.svg" alt="logo" width="120" />
+  [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?style=for-the-badge)](https://zustand-demo-git-master-thenofis-project.vercel.app/)
   <h1>Zustand Demo 🐻</h1>
   <p>
     Интерактивная "песочница" для демонстрации возможностей state manager'а Zustand в связке с Next.js, TypeScript и Tailwind CSS.
